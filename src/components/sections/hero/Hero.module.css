@@ -1,0 +1,46 @@
+.heroSection {
+  padding-top: clamp(3.5rem, 3.5vw, 8rem);
+  justify-content: center;
+  min-height: 100svh;
+  margin-bottom: var(--section-margin-bottom);
+}
+
+.subtitle {
+  display: block;
+  color: var(--color-text-secondary);
+  max-width: 56ch;
+  text-wrap: balance;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+  --step-next: var(--step-next2);
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  --step-next: var(--step-next1);
+}
+
+.cta {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+@media screen and (max-width: 768px) {
+  .heroSection {
+    min-height: auto;
+    justify-content: flex-start;
+  }
+}
+
+@media screen and (max-width: 476px) {
+  .cta {
+    gap: 0.5rem;
+    width: 100%;
+  }
+  .cta a {
+    width: 100%;
+  }
+}

@@ -1,0 +1,168 @@
+/* Button styles */
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  white-space: nowrap;
+
+  height: clamp(2.5rem, 1.8vw, 8rem);
+  padding: 0 clamp(1rem, 1.2vw, 4rem);
+  border-radius: 9000px;
+
+  box-shadow: var(--box-shadow-button);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+
+  cursor: pointer;
+
+  transition: background-color 0.2s ease;
+
+  backdrop-filter: blur(10px);
+  --webkit-backdrop-filter: blur(10px);
+}
+.button-primary {
+  background-color: var(--btn-bg, var(--color-primary));
+  color: var(--btn-text, var(--color-button-primary-text));
+}
+.button-primary:hover {
+  background-color: var(--btn-bg-hover, var(--color-primary-hover));
+}
+
+.button-primary:active {
+  background-color: var(--btn-bg-active, var(--color-primary-active));
+}
+
+.button-secondary {
+  background-color: var(--color-secondary);
+  color: var(--color-text-primary);
+}
+.button-secondary:hover {
+  background-color: var(--color-secondary-hover);
+}
+.button-secondary:active {
+  background-color: var(--color-secondary-active);
+}
+
+.button svg {
+  width: 1.3em;
+  height: 1.3em;
+}
+
+@media screen and (max-width: 375px) {
+  .button {
+    font-size: var(--fs-caption);
+    gap: 10px;
+  }
+}
+
+/* Icon button styles */
+.iconButton {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  height: var(--icon-button-size);
+  aspect-ratio: 1 / 1;
+
+  background-color: var(--color-secondary);
+  color: var(--color-text-primary);
+  border-radius: var(--btn-border-radius, 12px);
+  border: 1px solid rgba(15, 23, 42, 0.04);
+
+  cursor: pointer;
+  user-select: none;
+
+  transition: background-color 0.2s ease;
+}
+.iconButton svg {
+  height: calc(var(--icon-button-size) * var(--icon-size-ratio));
+  display: block;
+}
+.iconButton:hover {
+  background-color: var(--color-secondary-hover);
+}
+.iconButton:active {
+  background-color: var(--color-secondary-active);
+}
+
+/* Active link styles */
+.activeLink {
+  color: var(--color-nav-active);
+}
+
+.activeLink svg {
+  stroke-width: 2.5;
+}
+
+/* underline indicator for menu, tabs*/
+.underline-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  border-radius: 9999px;
+  width: var(--indicator-w);
+  transform: translateX(var(--indicator-x));
+  background-color: var(--color-nav-active);
+  opacity: var(--indicator-visible);
+  transition:
+    transform 0.25s ease,
+    width 0.25s ease,
+    opacity 0.16s ease;
+  pointer-events: none;
+}
+
+.link {
+  position: relative;
+  color: var(--color-text-primary);
+  transition: color 0.3s ease;
+
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 8px;
+
+  font-size: var(--fs-body);
+  font-weight: 400;
+  width: max-content;
+}
+.link span {
+  padding-bottom: 2px;
+  border-bottom: 1px solid currentColor;
+}
+.link:hover {
+  color: var(--color-nav-active);
+}
+.link svg {
+  height: 1.4em;
+  color: var(--color-text-primary);
+}
+
+/* Background */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(ellipse at 90% 30%, var(--color-ellipse-bg) 0%, transparent 50%), var(--color-bg);
+  z-index: -1;
+}
+
+.titleContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--step);
+  --step-next: var(--step-next3);
+}
+
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  position: relative;
+  --step-next: calc(var(--step) * 2);
+}

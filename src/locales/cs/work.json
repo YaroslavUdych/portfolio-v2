@@ -1,0 +1,38 @@
+{
+  "pillText": "Praxe a vlastní projekty",
+  "title": "Osobní projekty",
+  "pet-projects": {
+    "dashboard-crm": {
+      "description": "Full-stack Dashboard CRM s modulární monolitickou architekturou: autentizace JWT (access/refresh), chráněné trasy, CRUD správa uživatelů, nastavení účtu, přepínač motivů a frontendové testy."
+    },
+    "nodes-monitor": {
+      "description": "Full-stack aplikace pro monitoring uzlů s REST API, které simuluje průběžně aktualizovaná data. Frontend používá polling pro získávání dat a zobrazení změn stavu v reálném čase. Projekt je strukturován jako monorepozitář se sdílenými DTO typy a obsahuje Docker konfiguraci pro produkční nasazení."
+    },
+    "portfolio-v2": {
+      "description": "Aktualizované osobní portfolio vytvořené pomocí React 19 a TypeScriptu, s vícejazyčnou podporou (i18n), přepínáním tématu (light/dark), responzivním layoutem a plynulými animacemi (Framer Motion). Obsahuje validované formuláře (React Hook Form), podporu PWA a dosahuje skóre Lighthouse nad 90 ve všech metrikách."
+    },
+    "chat-app": {
+      "description": "Simulace chatu s automatickými odpověďmi pomocí externího API."
+    },
+    "translation-app": {
+      "description": "Responzivní překladač založený na DeepL API se serverovou logikou a dynamickými UI komponenty."
+    }
+  },
+  "experience": {
+    "pillText": "Role a odpovědnosti",
+    "title": "Zkušenosti",
+    "job-1": {
+      "company": "Roqo Practicum (stáž)",
+      "responsibilities": [
+        "Stáž se skutečnými scénáři vývoje. Týmová spolupráce (4 vývojáři + QA + TL)",
+        "Vývoj webové aplikace Kolo Icons. Agile/Scrum, Jira/Slack",
+        "Vývoj frontendové části, unit testy (Jest/RTL), code review, účast na stand-upech",
+        "Seznámení s CI/CD a integrací do moderních pipeline"
+      ]
+    }
+  },
+  "buttons": {
+    "view-project": "Demo",
+    "view-code": "Kód"
+  }
+}

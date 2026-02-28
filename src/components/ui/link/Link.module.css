@@ -1,0 +1,16 @@
+.linkButtonTypeSecondary {
+  --btn-bg: var(--color-secondary);
+  --btn-text: var(--color-text-primary);
+  --btn-bg-hover: var(--color-secondary-hover);
+  --btn-bg-active: var(--color-secondary-active);
+}
+.linkButtonTypeSecondary:hover {
+  background-color: var(--color-secondary-hover);
+}
+.linkButtonTypeSecondary:active {
+  background-color: var(--color-secondary-active);
+}
+
+.linkIconVariant {
+  --btn-border-radius: 50%;
+}

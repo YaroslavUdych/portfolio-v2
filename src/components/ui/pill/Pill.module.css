@@ -1,0 +1,16 @@
+.pill {
+  background-color: var(--pill-bg);
+  color: var(--pill-text);
+  box-shadow: var(--box-shadow-pill);
+  border-radius: 9000px;
+
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding-inline: clamp(0.6rem, 1vw, 1.2rem);
+  padding-block: clamp(0.2rem, 0.2vw, 0.35rem);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}

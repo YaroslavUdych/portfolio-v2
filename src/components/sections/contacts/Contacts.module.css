@@ -1,0 +1,32 @@
+.contactsCard {
+  display: grid;
+  grid-template-areas:
+    'text form'
+    'links form';
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: var(--padding-inline);
+  align-items: start;
+  max-width: none;
+}
+.contactsText {
+  grid-area: text;
+}
+.contactsLinks {
+  grid-area: links;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media screen and (max-width: 1025px) {
+  .contactsCard {
+    grid-template-areas:
+      'text'
+      'links'
+      'form';
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, auto);
+    gap: calc(var(--padding-inline) * 2);
+  }
+}

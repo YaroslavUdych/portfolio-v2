@@ -1,0 +1,15 @@
+.contactForm {
+  grid-area: form;
+  display: flex;
+  flex-direction: column;
+  gap: 1.7rem;
+}
+.submitButton {
+  align-self: flex-start;
+}
+
+@media screen and (max-width: 768px) {
+  .submitButton {
+    align-self: stretch;
+  }
+}

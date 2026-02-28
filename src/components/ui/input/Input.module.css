@@ -1,0 +1,94 @@
+.inputGroup {
+  position: relative;
+  width: 100%;
+  background: inherit;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === Input === */
+.input {
+  width: 100%;
+  padding: 10px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  color: var(--color-text-primary);
+  background-color: inherit;
+  transition: border-color 0.15s ease;
+  resize: none;
+}
+
+.input::placeholder {
+  color: var(--color-text-secondary);
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
+
+.input:-webkit-autofill,
+.input:-webkit-autofill:hover,
+.input:-webkit-autofill:focus,
+.input:-webkit-autofill:active {
+  -webkit-background-clip: text;
+  transition: background-color 5000s ease-in-out 0s;
+  -webkit-text-fill-color: var(--color-text-primary);
+}
+.input:focus {
+  border-color: var(--color-text-primary);
+}
+.input:not(:placeholder-shown):not(:focus) {
+  border-color: var(--color-text-secondary);
+}
+
+/* Label animation */
+.input:focus + .label,
+.input:not(:placeholder-shown) + .label {
+  top: 0;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05rem;
+  transform: translateY(-50%);
+  left: 20px;
+  color: var(--color-text-primary);
+}
+
+.input:not(:focus):not(:placeholder-shown) + .label {
+  color: var(--color-text-secondary);
+}
+
+/* === Label === */
+.label {
+  position: absolute;
+  padding: 0 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 12px;
+  pointer-events: none;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  background-color: var(--color-surface);
+  transition:
+    transform 0.15s ease-out,
+    top 0.15s ease-out,
+    left 0.15s ease-out,
+    font-size 0.15s ease-out;
+}
+
+/* === Error message === */
+.errorMessage {
+  position: absolute;
+  left: 10px;
+  top: 100%;
+  margin-top: 4px;
+  color: red;
+  font-size: 0.8rem;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-5px);
+  transition: all 0.2s ease;
+}
+
+.errorMessage.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(-2px);
+}

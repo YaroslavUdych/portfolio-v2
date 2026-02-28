@@ -1,0 +1,38 @@
+{
+  "pillText": "Practice & own projects",
+  "title": "Personal Projects",
+  "pet-projects": {
+    "dashboard-crm": {
+      "description": "Full-stack Dashboard CRM with modular monolithic architecture: JWT authentication (access/refresh), protected routes, user management CRUD, account settings, theme switcher, and frontend tests."
+    },
+    "nodes-monitor": {
+      "description": "A full-stack node monitoring application with a REST API that simulates continuously updated data. The frontend uses polling to fetch updates and display real-time state changes. The project is structured as a monorepo with shared DTO types and includes Docker configuration for production deployment."
+    },
+    "portfolio-v2": {
+      "description": "Updated personal portfolio built with React 19 and TypeScript, featuring multilingual support (i18n), theme switching (light/dark), responsive layout, and smooth animations (Framer Motion). Includes validated forms (React Hook Form), PWA support and Lighthouse scores above 90 across all metrics."
+    },
+    "chat-app": {
+      "description": "Chat simulation with auto-replies using a third-party API."
+    },
+    "translation-app": {
+      "description": "Responsive translator powered by the DeepL API with server-side logic and dynamic UI components."
+    }
+  },
+  "experience": {
+    "pillText": "Roles & responsibilities",
+    "title": "Experience",
+    "job-1": {
+      "company": "Roqo Practicum (internship)",
+      "responsibilities": [
+        "Internship with real-world development scenarios. Team collaboration (4 devs + QA + TL)",
+        "Development of the Kolo Icons web app. Agile/Scrum, Jira/Slack",
+        "Frontend development, unit testing (Jest/RTL), code review, participation in stand-ups",
+        "Familiar with CI/CD and integration into modern pipelines"
+      ]
+    }
+  },
+  "buttons": {
+    "view-project": "Demo",
+    "view-code": "Code"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "home": "Home",
+    "work": "Work",
+    "skills": "Skills",
+    "contacts": "Contacts",
+    "settings": "Settings"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "languages": {
+    "cs": "Czech",
+    "en": "English",
+    "uk": "Ukrainian"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "mobile_settings_panel": {
+    "title": "Settings",
+    "current_theme": "Appearance",
+    "current_language": "Interface Language"
+  },
+  "notifications": {
+    "language_changed": "Language changed to {{language}}"
+  },
+  "a11y": {
+    "language_switcher": "Interface language switcher",
+    "mobile_theme_toggle": "Theme switcher"
+  }
+}

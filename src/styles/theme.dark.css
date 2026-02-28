@@ -1,0 +1,45 @@
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #121218;
+  --color-bg-secondary: #141a21;
+
+  --color-primary: #8a42f6;
+  --color-primary-hover: #7a32e9;
+  --color-primary-active: #6a23d6;
+
+  --color-secondary: #3a3945;
+  --color-secondary-hover: #4a4957;
+  --color-secondary-active: #2f2e38;
+
+  --color-surface: #17171f;
+
+  --color-text-primary: #f7f7f8;
+  --color-nav-active: #cdacfd;
+  --color-text-secondary: #d0d6da;
+
+  --color-dropdown-bg: #26262c;
+  --color-dropdown-hover: #2f2f36;
+  --color-dropdown-active: #1e1e23;
+
+  --color-button-primary-text: #f7f7f8;
+
+  --pill-bg: #00bfa5;
+  --pill-text: #0b0b0e;
+
+  --color-border: #88888866;
+  --color-header-bg: rgba(18, 18, 24, 0.9);
+  --header-box-shadow: 0 1px 2px rgba(0, 0, 0, 0.9), 0 0px 2px rgba(0, 0, 0, 0.9);
+
+  --color-ellipse-bg: rgba(57, 31, 123, 0.08);
+
+  --color-overlay-bg: rgba(20, 26, 33, 0.5);
+
+  --box-shadow-pill: 0 2px 4px rgba(0, 0, 0, 0.35);
+  --box-shadow-button: 0 4px 10px rgba(0, 0, 0, 0.3), 0 12px 24px rgba(0, 0, 0, 0.2);
+
+  --color-card-border: rgba(138, 66, 246, 0.3);
+
+  --color-grid-line: rgba(38, 41, 51, 0.3);
+}

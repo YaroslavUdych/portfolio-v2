@@ -1,0 +1,21 @@
+{
+  "pillText": "Kontaktujte mě",
+  "title": "Kontakty",
+  "description": "Otevřený spolupráci a návrhům.<br/>Nejrychleji přes email nebo LinkedIn.",
+  "form": {
+    "name": "Jméno",
+    "email": "Email",
+    "message": "Napište svou zprávu...",
+    "send": "Odeslat zprávu",
+    "validation": {
+      "nameRequired": "*Jméno je povinné",
+      "nameMin": "*Jméno musí mít alespoň {{count}} znaky",
+      "emailRequired": "*Email je povinný",
+      "emailInvalid": "*Neplatná e-mailová adresa",
+      "messageRequired": "*Zpráva je povinná"
+    },
+    "success": "Zpráva byla úspěšně odeslána.<br/>Ozvu se vám co nejdříve.",
+    "error": "Odeslání se nezdařilo.<br/>Zkuste to prosím později nebo mě kontaktujte přes LinkedIn.",
+    "loading": "Odesílám zprávu..."
+  }
+}

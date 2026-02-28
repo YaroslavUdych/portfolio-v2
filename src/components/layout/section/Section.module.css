@@ -1,0 +1,21 @@
+.section {
+  display: flex;
+  flex-direction: column;
+
+  height: 100%;
+  width: 100%;
+
+  padding-inline: calc(var(--padding-inline) + 4rem);
+  padding-top: calc(clamp(3.75rem, 3.5vw, 8rem) + 2rem);
+}
+
+.section > *:not(:last-child) {
+  margin-bottom: var(--step-next);
+}
+
+@media screen and (max-width: 768px) {
+  .section {
+    padding-top: clamp(3rem, 3vw, 8rem);
+    padding-inline: var(--padding-inline);
+  }
+}

@@ -1,0 +1,54 @@
+.tabsCard {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.cardsButtonContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding-bottom: 1rem;
+}
+
+.cardsButtonContainer button {
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  transition: color 0.3s ease-in-out;
+}
+.cardsButtonContainer button:hover {
+  color: var(--color-text-primary);
+}
+.cardsButtonContainer button[aria-selected='true'] {
+  color: var(--color-nav-active);
+}
+
+.contentTabContainer {
+  display: grid;
+  gap: 1.2rem;
+  align-content: start;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+@media screen and (max-width: 630px) {
+  .cardsButtonContainer button {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 415px) {
+  .cardsButtonContainer {
+    gap: 0.5rem;
+  }
+  .tabsCard {
+    gap: 1rem;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .cardsButtonContainer button {
+    font-size: var(--fs-caption);
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "home": "Domů",
+    "work": "Práce",
+    "skills": "Dovednosti",
+    "contacts": "Kontakty",
+    "settings": "Nastavení"
+  },
+  "footer": {
+    "rights": "Všechna práva vyhrazena."
+  },
+  "languages": {
+    "cs": "Čeština",
+    "en": "Angličtina",
+    "uk": "Ukrajinština"
+  },
+  "theme": {
+    "light": "Světlé",
+    "dark": "Tmavé"
+  },
+  "mobile_settings_panel": {
+    "title": "Nastavení",
+    "current_theme": "Téma",
+    "current_language": "Jazyk rozhraní"
+  },
+  "notifications": {
+    "language_changed": "Jazyk byl změněn na {{language}}"
+  },
+  "a11y": {
+    "language_switcher": "Přepínač jazyka rozhraní",
+    "mobile_theme_toggle": "Přepínač tématu"
+  }
+}

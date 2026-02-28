@@ -1,0 +1,55 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+
+  width: 100%;
+  height: clamp(3.6rem, 3.5vw, 4rem);
+  padding: 0 var(--padding-inline);
+  padding-top: env(safe-area-inset-top);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: var(--color-header-bg);
+  box-shadow: var(--header-box-shadow);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.navLink {
+  color: var(--color-text-secondary);
+  transition: color 0.3s ease-in-out;
+  font-size: var(--fs-nav);
+  letter-spacing: 0.04em;
+  font-weight: 400;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navLink:hover:not(:global(.activeLink)) {
+  color: var(--color-text-primary);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+@media screen and (max-width: 768px) {
+  .nav {
+    display: none;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pillText": "Get in Touch",
+  "title": "Contacts",
+  "description": "Open to collaboration proposals.<br/>Fastest way - email or LinkedIn.",
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Write your message...",
+    "send": "Send Message",
+    "validation": {
+      "nameRequired": "*Name is required",
+      "nameMin": "*Name must be at least {{count}} characters",
+      "emailRequired": "*Email is required",
+      "emailInvalid": "*Invalid email address",
+      "messageRequired": "*Message is required"
+    },
+    "success": "Your message has been sent successfully.<br/>I'll contact you asap.",
+    "error": "Something went wrong.<br/>Please try again later or reach me via LinkedIn.",
+    "loading": "Sending message..."
+  }
+}

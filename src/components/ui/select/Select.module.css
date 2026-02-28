@@ -1,0 +1,56 @@
+.selectWrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: max-content;
+}
+
+.optionsList {
+  position: absolute;
+  z-index: 10;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  transform-origin: top center;
+  margin-top: 5px;
+  padding: 6px;
+  min-width: max-content;
+  width: 100%;
+
+  background-color: var(--color-dropdown-bg);
+  color: var(--color-text-primary);
+  border-radius: 0.6rem;
+  box-shadow: var(--box-shadow-button);
+  overflow: hidden;
+}
+
+.optionItem {
+  width: 100%;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 0.4em;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-heading);
+  font-size: var(--fs-caption);
+  letter-spacing: 0.02em;
+}
+.optionItem:hover:not(.selectedItem) {
+  background-color: var(--color-dropdown-hover);
+}
+.optionItem:not(:last-child) {
+  margin-bottom: 6px;
+}
+.selectedItem {
+  background-color: var(--color-dropdown-active);
+}
+
+.imageOption {
+  width: calc(var(--icon-button-size) * var(--icon-size-ratio));
+  height: calc(var(--icon-button-size) * var(--icon-size-ratio) * 0.8);
+  border-radius: 4px;
+  object-fit: cover;
+}

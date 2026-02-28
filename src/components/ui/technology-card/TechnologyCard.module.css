@@ -1,0 +1,38 @@
+.technologyCard {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  border-radius: 0.8rem;
+  height: 60px;
+
+  background: var(--color-surface);
+  box-shadow: var(--box-shadow-button);
+}
+
+.imageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90%;
+  aspect-ratio: 1 / 1;
+
+  border-radius: 0.5rem;
+  border: 1px solid var(--color-border);
+}
+
+.imageContainer img {
+  width: 65%;
+  height: 65%;
+  object-fit: contain;
+}
+
+.label {
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  font-family: var(--font-heading);
+  letter-spacing: 0.05em;
+  color: var(--color-text-primary);
+}

@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "home": "Головна",
+    "work": "Робота",
+    "skills": "Навички",
+    "contacts": "Контакти",
+    "settings": "Параметри"
+  },
+  "footer": {
+    "rights": "Усі права захищено."
+  },
+  "languages": {
+    "cs": "Чеська",
+    "en": "Англійська",
+    "uk": "Українська"
+  },
+  "theme": {
+    "light": "Світла",
+    "dark": "Темна"
+  },
+  "mobile_settings_panel": {
+    "title": "Налаштування",
+    "current_theme": "Тема",
+    "current_language": "Мова інтерфейсу"
+  },
+  "notifications": {
+    "language_changed": "Мову змінено на {{language}}"
+  },
+  "a11y": {
+    "language_switcher": "Перемикач мови",
+    "mobile_theme_toggle": "Перемикач теми"
+  }
+}
